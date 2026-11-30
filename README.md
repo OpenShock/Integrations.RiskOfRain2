@@ -29,3 +29,11 @@ All config options are available via BepInEx Config (r2modman configs) or ingame
 Thats it, you should be good to go!
 
 PS: You can also test your shockers via the Test Shockers button.
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
